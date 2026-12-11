@@ -143,7 +143,7 @@ blockquote {
 blockquote cite { display: block; margin-top: 10px; font-family: var(--sans); font-style: normal; font-size: 0.9rem; color: var(--ink-soft); }
 
 /* Team */
-.team { display: grid; grid-template-columns: repeat(5, 1fr); gap: 22px; margin-top: 1.5em; }
+.team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 1.5em; }
 .person h3 { font-size: 1.15rem; }
 .person p { font-size: 0.92rem; line-height: 1.45; }
 .person img, .person-placeholder { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); margin-bottom: 14px; }
