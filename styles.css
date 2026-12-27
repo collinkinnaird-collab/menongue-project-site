@@ -189,7 +189,7 @@ blockquote cite { display: block; margin-top: 10px; font-family: var(--sans); fo
   .programs, .ways { grid-template-columns: 1fr; }
   .program { flex-direction: column; min-height: 0; }
   .program img { flex: none; width: 100%; height: 240px; min-height: 0; }
-  .program-sewing img { flex: none; width: min(100%, 420px); height: auto; min-height: 0; aspect-ratio: 2 / 3; object-position: center; margin-inline: auto; }
+  .program-sewing img { flex: none; width: min(100%, 420px); height: auto; min-height: 0; aspect-ratio: 3 / 4; object-position: center 30%; margin-inline: auto; }
   .team { grid-template-columns: 1fr 1fr; }
   .section { padding: 64px 0; }
   .hero { min-height: 78vh; }
